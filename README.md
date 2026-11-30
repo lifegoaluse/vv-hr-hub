@@ -9,8 +9,15 @@ APK releases for app.hrhub
 | Field | Value |
 | --- | --- |
 | **Repository** | `lifegoaluse/vv-hr-hub` (Private) |
-| **Latest Version** | No releases uploaded yet |
+| **Android Package** | `app.hrhub` |
+| **Latest Version** | `v1.2.2` (Build `#25`) |
+| **APK Artifact** | `hr-hub-1.2.2.apk` (13.5 MB) |
+| **APK SHA-256** | `32a9221bfb56117b864931d523b049a7e55ca11e6e88f178b22540cb39e7d119` |
 | **Source Snapshot** | Optional (`source.zip` not yet attached) |
+
+### Latest Release Notes (`v1.2.2`)
+
+new
 
 ## How to Access on Desktop
 
@@ -36,9 +43,9 @@ gh release download --repo lifegoaluse/vv-hr-hub --pattern "*.apk"
 ### 3. Install APK & Verify Checksum from Desktop
 ```bash
 # Verify APK SHA-256 integrity (macOS / Linux)
-shasum -a 256 <app>.apk
+shasum -a 256 hr-hub-1.2.2.apk
 
 # Install onto a connected Android device via ADB
-adb install -r <app>.apk
+adb install -r hr-hub-1.2.2.apk
 ```
 
